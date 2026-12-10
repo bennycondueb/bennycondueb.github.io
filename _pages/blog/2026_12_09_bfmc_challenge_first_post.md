@@ -13,7 +13,7 @@ toc_sticky: true
 
 I wanted to take some time and describe a particular extra-curricular activity
 that I'm doing alongside Fourat Azzouz, Alessio Cammarata, and Francesco Federico.  
-That is, the BFMC Challenge, the **Bosch Future Mobility Challenge**.  
+That is, the **BFMC Challenge**, i.e. **Bosch Future Mobility Challenge**.  
 Let's say that the tone of this (and hopefully future) article is going to be very relaxed.
 Let's dive into it.
 
@@ -30,7 +30,8 @@ Looks pretty cool, innit?
 ### How did you join it?
 
 Team registration for the 2026/2027 edition closed on the 31st of October.  
-On the 28th of October, Alessio texts me saying *"Yo, this looks cool, I would like to do it, if you are in we make a team"*
+On the 28th of October, Alessio texts me saying  
+*"Yo, this looks cool, I would like to do it, if you are in we can make a team"*
 and attaches the link to the Competition.  
 We discuss a little bit about the bureaucracy, as we needed an Academic Mentor, a minimum number
 of people and so on. By the 30th we were registered, call that *Fast Lane*.  
@@ -49,34 +50,34 @@ Deeper than you thought, uh?
 **Academic Mentor**: Dr. Luis Castellanos, Researcher in the DIMEAS department for ADAS and Autonomous Driving.  
 Me and Alessio have known him for the past 2 years, and words cannot express the sincere gratitude towards
 him and his impact on our Formula Student journey.  
-Luis also worked with Dr. Eugenio Tramacere (he will be mentioned in future articles, trust me), whose
+Luis also works with Dr. Eugenio Tramacere (he will be mentioned in future articles, trust me), whose
 PhD Thesis was on Autonomous Driving for 1:10 Cars, using Cameras. Guess what we are using in the BFMC...
 
 **Alessio Cammarata**: Me and Alessio have known eachother since our *freshmen* year, working together
 in SCD, *Squadra Corse Driverless*.  
 We've spent countless hours working together, one on the opposite
 side of the office desk, doing our own thing, and interrupting the other when something was not correct.
-We've participated in FSA ATA 2025 together, slept in the same tent as my city boy brain couldn't phantom how to set up a tent,
+We've participated in FSA ATA 2025 together, slept in the same tent as my city boy brain couldn't phantom how to set up one,
 and I can keep on listing things.  
 I trust Alessio with an open IDE like few other people. He knows his stuff.
 
 **Fourat Azzouz**: *"my addition"* to the Team as he joined after I proposed the challenge to him.  
-We've been colleagues since first year, and Fourat is the Academic beast. His average is the highest I've
+We've been colleagues since first year, and Fourat is the Academic Beast. His average is the highest I've
 ever witnessed with my own eyes for a PoliTO student.  
-He likes to apply his knowledge to real stuff, and he decided to take on the challenge for this exact reason.
+He likes to apply his knowledge to real stuff, and he decided to take on the challenge for this exact reason.  
 I have good feelings about his impact.
 
 **Francesco Federico**: *"Alessio's addition"*, as he's the one who "found" him and asked to take part into the project.  
 Francesco is the only one actually holding a Degree between the 4 of us, and he worked for 2 years
 in the Electronics Department of Salento Racing Team, UniSalento's FSAE Team.  
 He has worked on real cars, real voltages, and is now studying *Big Data & AI*.  
-He probably has the biggest knowledge pool among us and having someone **senior** (or unc, if you prefer) is
+He probably has the biggest knowledge pool among us and having someone **senior** (or *unc*, if you prefer) is
 necessary to have another POV on the problem we are facing.  
 I like his attitude.  
 
 **Roles**: I hate bureaucracy but it's necessary, and the Team needed a *Team Leader*.
-After a *kind* suggestion from Alessio, I decided to take that role.
-Practically, I'll just be the PowerPoint guy when there's strictly the need to have PowerPoint.
+After a *kind* suggestion from Alessio, I decided to take that role.  
+Practically, I'll just be the PowerPoint guy when there's strictly the need to have PowerPoint.  
 Realistically, we are all on the same page, just with different labels.
 
 ## What Happened
@@ -85,15 +86,16 @@ Realistically, we are all on the same page, just with different labels.
 
 *Note: all of this happened on Sunday, 2026/12/06*  
 Our day started around 10:00 and finished around 19:00.  
-The objective was simple: **finish the first Project Status**.  
-Sounds easier said than done as the camera was not gathering any data.  
+The objective was simple: **finish the first Project Status 1**, our first real deadline.  
+Sounds easier said than done as the camera was not capturing any image.  
 We tried them all, changing the position, connections, I/O checks with the Raspberry, nothing.
 Then we take a closer look, and a pin is broken. That explained why the Raspberry recognized the
-connection but not the camera, as it couldn't turn. This realization arrived at 18:30.  
+connection but not the camera, as it couldn't turn.  
+This realization arrived at **18:30**.  
 In the 8 hours in the middle, the following happened:
 
 - Connected to the car via the provided code, moved it around
-- SSH into the Raspberry
+- SSH'd into the Raspberry
 - Recognizing the software in the Raspberry was not the same we were provided
 - Try to Flash again the Raspberry
 - The car turns off because the battery is dead
@@ -107,7 +109,7 @@ In the 8 hours in the middle, the following happened:
 - Updated software configured
 - We are back at the start
 
-These shenanigans were stressful, but funny afterwards.  
+The definition of shenanigans applies pretty well to this day.  
 The Marshall in the background is one of my most affectionate companions.
 We listened to a LOT of rock that day.  
 I have a good feeling about this project.  
