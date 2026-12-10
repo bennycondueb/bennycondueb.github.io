@@ -1,6 +1,5 @@
 ---
 #TODO: improve the buttons  
-#TODO (later): improve portfolio page
 #TODO: maybe add something about personal coding guidelines? blog post? 
 
 title: "bennycondueb;"
@@ -56,12 +55,17 @@ portfolio_row:
 text_blog_row: 
     - excerpt: "# Blog posts Picks"
 
-# blog_row:
-#   - image_path: assets/images/vo_pipeline.png
-#     alt: "placeholder image 1"
-#     title: "Placeholder 1"
-#     excerpt: "This is some sample content that goes here with **Markdown** formatting."
-
+blog_row:
+  - image_path: assets/images/roszie-woman-7780330_1920.png
+    alt: "open source image about learning for the learning in the AI era blog post"
+    title: "Learning in the AI Era"
+    excerpt: "Discussion about learning through AI tools at University level"
+    url: _pages/blog/2026_10_28_learning_in_ai_era/
+  - image_path: assets/images/fast_toret_to_team_picture.jpg
+    alt: "Team Picture of Fast & Toret-TO for the blog post about BFMC first day of work"
+    title: "BFMC, Day One"
+    excerpt: "First Blog Post about the BFMC, Bosch Future Mobility Challenge"
+    url: _pages/blog/2026_12_09_bfmc_challenge_first_post
 
 ---
 
@@ -79,3 +83,7 @@ text_blog_row:
 </div>
 
 {% include feature_row id="text_blog_row" type="center" %}
+
+<div class="uniform-icons">
+  {% include feature_row.html id="blog_row" %}
+</div>
