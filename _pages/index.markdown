@@ -65,7 +65,7 @@ blog_row:
     alt: "Team Picture of Fast & Toret-TO for the blog post about BFMC first day of work"
     title: "BFMC, Day One"
     excerpt: "First Blog Post about the BFMC, Bosch Future Mobility Challenge"
-    url: _pages/blog/2026_12_09_bfmc_challenge_first_post
+    url: _pages/blog/2026_12_09_bmfc_challenge_first_post/
 
 ---
 
